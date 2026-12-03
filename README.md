@@ -1,4 +1,4 @@
-# ☿ Planetary Hour and Day Markings
+# ☿ Planetary Hour and Day Markings: TRY IT OUT HERE -> https://khrollo963.github.io/Planetary-Hours-/
 ### Delivered by the Arbatel and Shams Al Ma’rif
 
 > *An interactive instrument for reading the planetary day and hour: the Olympic spirit seals of the Arbatel, the angels and djinn of each planet, and the function of every hour from the Shams al-Ma’rif.*
